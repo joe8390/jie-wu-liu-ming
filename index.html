@@ -15,6 +15,7 @@
       <div class="bg-layer bg-christmas"></div>
       <div class="bg-layer bg-newyear"></div>
       <div class="bg-layer bg-spring"></div>
+      <div class="bg-layer bg-exclusive"></div>
       <div class="bg-custom" id="bg-custom"></div>
       <div class="bg-grain"></div>
       <div class="bg-vignette"></div>
@@ -42,7 +43,7 @@
             <span class="brand-seal brand-seal-small" aria-hidden="true">名</span>
             <span>HOLIDAY · SIGNATURES</span>
           </div>
-          <div class="producer-top">制作人：<b>骆神</b></div>
+          <button class="producer-top" id="producer-top" type="button">制作人：<b>骆神</b></button>
         </header>
 
         <section class="home-hero">
@@ -86,6 +87,16 @@
           </article>
         </section>
 
+        <button class="creator-strip" id="creator-entry" type="button" aria-label="查看创作者信息：骆神">
+          <span class="creator-strip-portrait" aria-hidden="true">骆</span>
+          <span class="creator-strip-copy">
+            <small>创作者信息 · CREATOR</small>
+            <strong>骆神</strong>
+            <span>我最喜欢配范子鑫</span>
+          </span>
+          <span class="creator-strip-arrow">查看我的信息 <b aria-hidden="true">→</b></span>
+        </button>
+
         <section class="home-archives" id="home-archives" hidden aria-label="我的存档">
           <div class="archives-head">
             <h2>我的存档</h2>
@@ -100,6 +111,56 @@
         </footer>
       </div>
     </main>
+
+    <!-- ------------------------------------------------------------------ -->
+    <!--  Creator                                                            -->
+    <!-- ------------------------------------------------------------------ -->
+    <section class="creator-view" id="creator-view" hidden aria-label="创作者信息">
+      <div class="creator-shell">
+        <header class="creator-top">
+          <button class="creator-back" id="creator-back" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            <span>返回主页</span>
+          </button>
+          <span class="creator-top-mark">节物留名 · 制作人</span>
+        </header>
+
+        <div class="creator-hero">
+          <div class="creator-portrait" aria-hidden="true">
+            <span class="creator-crown">♛</span>
+            <b>骆</b>
+          </div>
+          <div class="creator-identity">
+            <p class="creator-kicker">THE CREATOR · 创作者信息</p>
+            <button class="creator-name" id="creator-name" type="button" aria-label="骆神。连续点击 6 次可以打开主人入口">骆神</button>
+            <p class="creator-name-hint" id="creator-name-hint">连续点击名字 6 下，打开主人入口</p>
+            <div class="creator-bio">
+              <span>简介</span>
+              <p>我最喜欢配范子鑫</p>
+            </div>
+          </div>
+        </div>
+
+        <section class="creator-exclusive" aria-label="我的专属空间">
+          <div class="creator-exclusive-main">
+            <p class="creator-kicker">EXCLUSIVE · 专属空间</p>
+            <h2>我的专属空间</h2>
+            <p class="creator-exclusive-desc">鎏金主题，比普通空间更豪华贵气。规则和其他空间一样：留名、一笔成字、写纸条。</p>
+            <p class="creator-space-code">专属空间号 <b id="creator-space-code">------</b></p>
+          </div>
+          <div class="creator-exclusive-action">
+            <button class="btn btn-primary creator-enter" id="creator-enter" type="button">进入我的专属空间</button>
+            <p class="creator-exclusive-note">访客可以直接进入；主人可连续点击名字 6 下，输入密码进入。</p>
+          </div>
+          <p class="form-error creator-error" id="creator-error" role="alert" hidden></p>
+        </section>
+
+        <footer class="creator-foot">
+          <span>制作人 · 骆神</span>
+          <span>把名字留在节日里</span>
+        </footer>
+      </div>
+    </section>
 
     <!-- ------------------------------------------------------------------ -->
     <!--  Space                                                              -->
